@@ -1,0 +1,2 @@
+add_executable(assert_tests main.cpp)
+target_link_libraries(assert_tests PRIVATE tasks_lib)
